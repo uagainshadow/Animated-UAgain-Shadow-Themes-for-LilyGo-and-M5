@@ -1,0 +1,21 @@
+{
+  "rf": "rf.gif",
+  "rfid": "rfid.gif",
+  "nrf": "nrf.gif",
+  "wifi": "wifi.gif",
+  "ble": "bluetooth.gif",
+  "ir": "ir.gif",
+  "fm": "fm.gif",
+  "files": "file.gif",
+  "gps": "gps.gif",
+  "others": "other.gif",
+  "interpreter": "inter.gif",
+  "connect": "connect.gif",
+  "clock": "clock.gif",
+  "config": "config.gif",
+ "priColor": "9999",
+  "secColor": "3d4e",
+  "bgColor": "0000",
+  "border": 0,
+  "label": 0
+}
